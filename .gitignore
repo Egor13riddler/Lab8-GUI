@@ -1,0 +1,11 @@
+#IntelliJ IDE files
+.idea/
+*.iml
+
+Javadoc/
+out/
+build/
+target/
+*.class
+*.jar
+*.csv

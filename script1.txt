@@ -1,0 +1,14 @@
+add 1
+sss
+1
+1
+1
+1
+ACTION
+show
+add
+sd
+
+clear
+show
+executeScript script1.txt
